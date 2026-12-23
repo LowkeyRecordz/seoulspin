@@ -52,6 +52,7 @@ nav b{font:400 26px/1 Anton,Impact,sans-serif}
 nav .links{display:flex;gap:18px;overflow-x:auto;flex:1;font-weight:600;scrollbar-width:none}
 nav .links a{text-decoration:none;white-space:nowrap;padding:10px 0;flex:none}
 nav .links a:hover,nav .links a:focus-visible{box-shadow:inset 0 -4px var(--lime)}
+nav .links a.hot{color:var(--pink);font-weight:800}
 .yt{background:var(--pink);color:#fff;text-decoration:none;font-weight:800;padding:12px 16px;min-height:44px;display:inline-flex;align-items:center}
 .lang{display:inline-flex;align-items:center;gap:6px;font-weight:800}
 .lang select{font:700 15px Archivo,system-ui,sans-serif;min-height:44px;padding:0 10px;background:var(--lime);color:#111;border:2px solid var(--line);border-radius:0;cursor:pointer}
@@ -121,7 +122,7 @@ footer .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:
 <body>
 <nav><div class="wrap">
 <img src="logo.png" alt="Seoul Spin logo"><b>SEOUL SPIN</b>
-<div class="links"><a href="#top-stories" data-i="n1">À la une</a><a href="#nme-25" data-i="n2">NME 25</a><a href="#krnb-desk" data-i="n3">Pôle K-R&amp;B</a><a href="#spin-pick" data-i="n4">Spin pick</a><a href="#writers" data-i="n6">Chroniqueurs</a><a href="archive.html" data-i="n7">Archives</a><a href="#watch" data-i="n5">Regarder</a></div>
+<div class="links"><a class="hot" href="archive.html" data-i="n7">Archives</a><a href="#top-stories" data-i="n1">À la une</a><a href="#nme-25" data-i="n2">NME 25</a><a href="#krnb-desk" data-i="n3">Pôle K-R&amp;B</a><a href="#spin-pick" data-i="n4">Spin pick</a><a href="#writers" data-i="n6">Chroniqueurs</a><a href="#watch" data-i="n5">Regarder</a></div>
 <label class="lang"><span class="sr" data-i="lang">Langue</span><select id="lang"></select></label>
 <a class="yt" href="https://www.youtube.com/@seoulspin" data-i="yt">Voir sur YouTube</a>
 </div></nav>
